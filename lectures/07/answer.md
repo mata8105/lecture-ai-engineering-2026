@@ -68,7 +68,7 @@
 2026-12-06T13:45:45.694000+00:00 2026/12/06/[$LATEST]79d3145a1f78464cb1a3350ee9ffc37f REPORT RequestId: a68f0841-27dc-4a14-9553-f435b650fa38   Duration: 4740.79 ms    Billed Duration: 5077 ms        Memory Size: 128 MB     Max Memory Used: 90 MB  Init Duration: 336.00 ms
 ```
 
-- 気づき・疑問：
+- 気づき・疑問：plan で36件の作成と削除0件を確認してから apply した。チャット画面ではログイン後に回答が返り、ログイン情報を付けずにAPIを呼ぶと 401 が返ったため、認証の有無による動作の違いを確認できた。
 
 ## 宿題
 
